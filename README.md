@@ -24,7 +24,7 @@ I'm a passionate developer who enjoys building for the web, exploring intelligen
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python" alt="HTML, CSS, JavaScript, Python" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python" alt="HTML, CSS, JavaScript, Python, TypeScript" />
 </p>
 
 ### Currently Exploring
