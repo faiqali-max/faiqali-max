@@ -1,6 +1,6 @@
 # 👋 Hi, I'm FAIQ ALI
 
-### Developer • AI/ML Enthusiast • Future Software Engineer
+### Student • Developer • AI/ML Enthusiast • Future Software Engineer
 
 I'm a passionate developer who enjoys building for the web, exploring intelligent systems, and solving real-world problems through technology. I'm currently learning **Full-Stack Development** while expanding my knowledge of **Artificial Intelligence, Machine Learning, Cybersecurity, and DevOps**.
 
