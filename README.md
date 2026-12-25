@@ -2,7 +2,7 @@
 
 ### Student • Developer • AI/ML Enthusiast • Future Software Engineer
 
-I'm a passionate developer who enjoys building for the web, exploring intelligent systems, and solving real-world problems through technology. I'm currently learning **Full-Stack Development** while expanding my knowledge of **Artificial Intelligence, Machine Learning, Cybersecurity, and DevOps**.
+I'm a passionate developer who enjoys building for the web, exploring intelligent systems, and solving real-world problems through technology. I'm currently learning ***Full-Stack Development*** while expanding my knowledge of ***Artificial Intelligence***, ***Machine Learning***, ***Cybersecurity***, and ***DevOps***.
 
 🌐 **Portfolio:** [faiqali-portfolio.vercel.app](https://faiqali-portfolio.vercel.app)
 
@@ -10,10 +10,10 @@ I'm a passionate developer who enjoys building for the web, exploring intelligen
 
 ## 🚀 About Me
 
-- 💻 I work with **HTML, CSS, JavaScript, and Python**.
-- 🌱 Currently learning **Full-Stack Web Development**.
-- 🤖 Interested in AI, Machine Learning, Deep Learning, and intelligent agents.
-- 🔐 Exploring Cybersecurity, secure software development, and DevOps.
+- 💻 I work with ***HTML***, ***CSS***, ***JavaScript***, ***TypeScript***, and ***Python***.
+- 🌱 Currently learning ***Full-Stack Web Development*** and ***Agentic AI***.
+- 🤖 Interested in ***Artificial Intelligence***, ***Machine Learning***, ***Deep Learning***, and ***Intelligent Agents***.
+- 🔐 Exploring ***Cybersecurity***, ***Secure Software Development***, and ***DevOps***.
 - 🛠️ Interested in building practical projects, developer tools, and future SaaS products.
 - 🎯 Focused on continuous learning, problem-solving, and writing better code.
 
